@@ -1,5 +1,3 @@
-#### Description of Change
-
 ## LIS (Longest Increasing Subsequence) Visualizer
 
 This PR adds a simple interactive visualizer for the Longest Increasing Subsequence (LIS) problem.
